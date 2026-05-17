@@ -1,2 +1,2 @@
 # InoSaber
-Lightsaber replica project using Arduino Nano and WS2812B
+Lightsaber replica project using Arduino Nano, WS2812B, DFPlayer Mini soundboard, powered by an 18650 cell.
